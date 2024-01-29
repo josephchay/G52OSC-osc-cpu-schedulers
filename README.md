@@ -1,13 +1,51 @@
 # G52OSC Operating Systems and Concurrency (Group - PGB02)
-## Project Description
 
-In this coursework, the group has implemented 3 schedulers in C programming language. The 3 schedulers are: First Come First Serve (FCFS), Round Robin (RR), and Multi-Level Feedback Queue (MLFQ). All 3 schedulers are combined into ONE code file. The users of the program are given the option to choose which scheduler they want to run, then also enter the following: Arrival Time, Burst Time, and Time Quantum for RR and MLFQ. Upon successful entry of values into the scheduler algorithm, the program will display: the initial queue, the process start and end times, gantt chart, execution and idle blocks, the scheduling calculation information, and the scheduling calculation performance. 
+---
 
-## Requirements 
+# Table of Contents
+- [Project Description](#project-description)
+- [Showcases](#showcases)
+  - [First Come, First Served (FCFS)](#first-come-first-served-fcfs)
+  - [Round Robin (RR)](#round-robin-rr)
+  - [Multi-Level Feedback Queue (MLFQ)](#multi-level-feedback-queue-mlfq)
+- [Software Requirements](#software-requirements)
+- [How to Run](#how-to-run)
+- [Contributors](#contributors)
 
+# Project Description
+
+In this coursework, the group has implemented 3 schedulers in C programming language. 
+The 3 schedulers are: First Come First Serve (FCFS), Round Robin (RR), and Multi-Level Feedback Queue (MLFQ). 
+All 3 schedulers are combined into ONE code file. The users of the program are given the option to choose which scheduler they want to run, 
+then also enter the following: Arrival Time, Burst Time, and Time Quantum for RR and MLFQ. 
+Upon successful entry of values into the scheduler algorithm, the program will display: 
+the initial queue, the process start and end times, gantt chart, execution and idle blocks, the scheduling calculation information, 
+and the scheduling calculation performance.
+
+---
+
+# Showcases
+## First Come, First Served (FCFS)
+![image](https://github.com/josephchay/cpu-schedulers/assets/136827046/c40376b0-0839-4106-b3b2-80ce5669e82b)
+![image](https://github.com/josephchay/cpu-schedulers/assets/136827046/fcba6098-7b82-4463-830b-bc6da5636fdf)
+![image](https://github.com/josephchay/cpu-schedulers/assets/136827046/7e68dced-9939-46c4-9a8f-178f9b9e2032)
+
+## Round Robin (RR)
+![image](https://github.com/josephchay/cpu-schedulers/assets/136827046/681dbfdb-21eb-4b3e-aa68-91e012b26ab0)
+![image](https://github.com/josephchay/cpu-schedulers/assets/136827046/fe37eca3-873c-4421-a925-95fd3f4458ad)
+![image](https://github.com/josephchay/cpu-schedulers/assets/136827046/3d49f322-e81e-4ca5-b96f-8c2d1cad7542)
+
+## Multi-Level Feedback Queue (MLFQ)
+![image](https://github.com/josephchay/cpu-schedulers/assets/136827046/640dc94e-d7d8-4d30-b03f-afc15cbf7cca)
+![image](https://github.com/josephchay/cpu-schedulers/assets/136827046/5d7d6775-bf85-4782-957f-44d06d6c8cb0)
+![image](https://github.com/josephchay/cpu-schedulers/assets/136827046/9ca15ec0-4d0f-4a1f-92c7-f5a2fb0afe0b)
+
+---
+
+# Software Requirements
 Any IDE software that supports compiling and editing of C language (e.g. VSCode or CodeBlocks).
 
-## How to Run
+# How to Run
 To execute the C program using an Integrated Development Environment (IDE) or a command terminal, follow the steps laid out below:
 
 For IDEs including VSCode, CodeBlocks, and CLion:
@@ -20,8 +58,11 @@ For IDEs including VSCode, CodeBlocks, and CLion:
     b.	For CLion:
         i.	Click on the ‘Run’ button on the top right corner to execute the program.
 4)	The first prompt will require entering the choice of algorithm from First Come, First Served, Round Robin, or Multi-Level Feedback Queue.
-5)	Succeeding prompts will require the number of tasks processes, with the arrival and burst times for each of the given processes. Round Robin and Multi-Level Feedback Queue     algorithms will require Time Quantum.
-6)	Upon successful inputs, the program will output the initial process queue, start and end times of each process, the Gantt chart illustrating the execution timeline, detailed scheduling calculations, and the performance metrics including average response, waiting, and turnaround times, alongside the throughput.
+5)	Succeeding prompts will require the number of tasks processes, with the arrival and burst times for each of the given processes. Round Robin and Multi-Level Feedback Queue
+algorithms will require Time Quantum.
+6)	Upon successful inputs, the program will output the initial process queue, start and end times of each process, 
+the Gantt chart illustrating the execution timeline, detailed scheduling calculations, and the performance metrics including average response, 
+waiting, and turnaround times, alongside the throughput.
 
 For command terminal on Unix-like systems:
 1)	Open the terminal.
@@ -37,8 +78,9 @@ For command prompt on Windows:
 4)	Run the program with `program.exe` and likewise provide the necessary inputs prompted by the program.
 5)	The results will be displayed in the CMD window.
 
+---
 
-## Contributors 
+# Contributors 
 - Lua Chong En hcycl5@nottingham.edu.my
 - Joseph Emmanuel Chay Huan Qin hcyjc11@nottingham.edu.my
 - Jonathan James Rawding hfyjk6@nottingham.edu.my
